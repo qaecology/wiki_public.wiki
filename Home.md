@@ -5,4 +5,6 @@ The wiki is designed for anyone in the QAEco/CEBRA research group to edit and sh
 For a brief introduction to GitHub wikis, see [here](https://help.github.com/articles/about-github-wikis)
 For a tutorial on how to add pages, see [here](https://help.github.com/articles/adding-wiki-pages-via-the-online-interface/)
 
-[Here's](https://github.com/goldingn/testwiki_private/wiki) a private version of the wiki - can you see it?
+[Here's](https://github.com/goldingn/testwiki_private/wiki) a private version of the wiki - can you see it
+
+This is great
