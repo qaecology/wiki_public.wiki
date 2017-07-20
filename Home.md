@@ -7,4 +7,7 @@ For a tutorial on how to add pages, see [here](https://help.github.com/articles/
 
 Haha
 
+[Here's](https://github.com/goldingn/testwiki_private/wiki) the private version of the wiki - can you see it?
+
+
 Hello.
