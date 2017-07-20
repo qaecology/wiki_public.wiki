@@ -1,6 +1,6 @@
 rmarkdown test run
 ==================
 
-``` r
+``` {r eval = TRUE, echo = TRUE}
 plot(1:10)
 ```
