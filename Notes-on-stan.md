@@ -1,4 +1,4 @@
-This page will continue to grow with links and resources/tips for using stan. Suggested reading before attempting these resources includes familiarising with the basics of Bayesian inference. 
+This page will continue to grow with links and resources/tips for using stan. Suggested background knowledge is familiarity with the basics of Bayesian inference. 
 
 [Sorensen et al 2016](http://www.ling.uni-potsdam.de/~vasishth/pdfs/SorensenHohensteinVasishth2016.pdf) is a very helpful paper with detailed instructions and easy to read code (both the R scripts and stan files) to build up hierarchical models. 
 
