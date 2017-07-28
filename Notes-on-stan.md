@@ -8,4 +8,6 @@ This page will continue to grow with links and resources/tips for using stan. Su
 
 [Video lectures](https://www.youtube.com/watch?v=WFv2vS8ESkk) by Richard McElreath, author of the book Statistical Rethinking. 
 
+*Note* if you are a Mac user and have upgraded to R 3.4.0 or higher, and stan is spitting out a generic error message, something like 'C++ exception', then you need to try reinstalling rstan from source.
+
 To be continued!
