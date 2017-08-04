@@ -59,5 +59,5 @@ This section contains links and resources/tips for using Stan. Much of this mate
 
 <a name="rmdlink"/>
 
-# Link to R markdown tutorial
+## Link to R markdown tutorial
 [Here's](https://htmlpreview.github.io/?https://github.com/goldingn/testwiki/blob/master/test.html) a link to a test R markdown tutorial.  
