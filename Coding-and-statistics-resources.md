@@ -8,6 +8,7 @@ This page contains information and links to resources on coding and statistics.
 [Version control with git](#usinggit)  
 [Reproducible R with remake](#usingremake)  
 [Structured decision making](#sdmaking)  
+[Link to an RMarkdown tutorial](#rmdlink)  
 
 <a name="usingr"/>
 
@@ -55,3 +56,8 @@ This section contains links and resources/tips for using Stan. Much of this mate
 
 ## Introduction to structured decision making
 - add some links
+
+<a name="rmdlink"/>
+
+# Link to R markdown tutorial
+[Here's](https://htmlpreview.github.io/?https://github.com/goldingn/testwiki/blob/master/test.html) a link to a test R markdown tutorial.  
