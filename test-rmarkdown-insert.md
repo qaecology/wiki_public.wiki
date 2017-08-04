@@ -1,1 +1,0 @@
-[Here's](https://htmlpreview.github.io/?https://github.com/goldingn/testwiki/blob/master/test.html) a link to a test R markdown tutorial
