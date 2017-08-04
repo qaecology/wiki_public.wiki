@@ -6,7 +6,7 @@ This page contains information and links to resources on coding and statistics.
 [Using GIS software](#gis)  
 [Making a website](#websites)  
 [Version control with git](#usinggit)  
-[Reproducible R with remake](#usingremake)
+[Reproducible R with remake](#usingremake)  
 [Structured decision making](#sdmaking)  
 
 <a name="usingr"/>
