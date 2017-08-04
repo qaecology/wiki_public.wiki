@@ -6,6 +6,7 @@ This page contains information and links to resources on coding and statistics.
 [Using GIS software](#gis)  
 [Making a website](#websites)  
 [Version control with git](#usinggit)  
+[Reproducible R with remake](#usingremake)
 [Structured decision making](#sdmaking)  
 
 <a name="usingr"/>
@@ -43,6 +44,11 @@ This section contains links and resources/tips for using Stan. Much of this mate
 <a name="usinggit"/>
 
 ## Version control with Git
+- add some links
+
+<a name="usingremake"/>
+
+## Reproducible R with remake
 - add some links
 
 <a name="sdmaking"/>
