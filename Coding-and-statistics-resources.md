@@ -60,6 +60,6 @@ This section contains links and resources/tips for using Stan. Much of this mate
 <a name="cclink"/>
 
 ## Link to coding club tutorials
-- [Here's](https://htmlpreview.github.io/?https://github.com/qaecology/wiki_public/blob/master/coding_club_demos/parallel-r-demo.html) a link to a tutorial on parallel R.  
-- [Here's](https://github.com/egouldo/Reproducible-Toy/blob/master/vignettes/dplyr_demo_ecol_data.md) a link to a tutorial on using dplyr and tidyr.  
-- [Here's](https://htmlpreview.github.io/?https://github.com/qaecology/wiki_public/blob/master/coding_club_demos/RSwithR.html) a link to a tutorial on remote sensing in R.  
+- A [tutorial](https://htmlpreview.github.io/?https://github.com/qaecology/wiki_public/blob/master/coding_club_demos/parallel-r-demo.html) on parallel R.  
+- A [tutorial](https://github.com/egouldo/Reproducible-Toy/blob/master/vignettes/dplyr_demo_ecol_data.md) on using dplyr and tidyr.  
+- A [tutorial](https://cdn.rawgit.com/qaecology/wiki_public/cde86b8d/coding_club_demos/RSwithR.html) on remote sensing in R.  
