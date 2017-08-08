@@ -1,4 +1,4 @@
-Welcome to the QAEco test wiki!
+Welcome to the QAEco public wiki!
 
 The wiki is designed for anyone in the QAEco/CEBRA research group to edit and share information with others.
 
