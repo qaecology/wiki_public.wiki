@@ -8,12 +8,12 @@ This page contains information and links to resources on coding and statistics.
 [Version control with git](#usinggit)  
 [Reproducible R with remake](#usingremake)  
 [Structured decision making](#sdmaking)  
-[Links to coding club tutorials](#cclink)  
 
 <a name="usingr"/>
 
 ## Using R
-- here is a good basic introduction to R
+- A [tutorial](https://htmlpreview.github.io/?https://github.com/qaecology/wiki_public/blob/master/coding_club_demos/parallel-r-demo.html) on parallel R.  
+- A [tutorial](https://github.com/egouldo/Reproducible-Toy/blob/master/vignettes/dplyr_demo_ecol_data.md) on using dplyr and tidyr.  
 
 <a name="stanmodels"/>
 
@@ -35,7 +35,7 @@ This section contains links and resources/tips for using Stan. Much of this mate
 <a name="gis"/>
 
 ## Using GIS software
-- links
+- A [tutorial](https://cdn.rawgit.com/qaecology/wiki_public/cde86b8d/coding_club_demos/RSwithR.html) on remote sensing in R.  
 
 <a name="websites"/>
 
@@ -56,10 +56,3 @@ This section contains links and resources/tips for using Stan. Much of this mate
 
 ## Introduction to structured decision making
 - add some links
-
-<a name="cclink"/>
-
-## Link to coding club tutorials
-- A [tutorial](https://htmlpreview.github.io/?https://github.com/qaecology/wiki_public/blob/master/coding_club_demos/parallel-r-demo.html) on parallel R.  
-- A [tutorial](https://github.com/egouldo/Reproducible-Toy/blob/master/vignettes/dplyr_demo_ecol_data.md) on using dplyr and tidyr.  
-- A [tutorial](https://cdn.rawgit.com/qaecology/wiki_public/cde86b8d/coding_club_demos/RSwithR.html) on remote sensing in R.  
