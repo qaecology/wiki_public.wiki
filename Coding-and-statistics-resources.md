@@ -59,5 +59,5 @@ This section contains links and resources/tips for using Stan. Much of this mate
 
 <a name="rmdlink"/>
 
-## Link to R markdown tutorial
-[Here's](https://htmlpreview.github.io/?https://github.com/goldingn/testwiki/blob/master/test.html) a link to a test R markdown tutorial.  
+## Link to coding club tutorials
+- [Here's](https://htmlpreview.github.io/?https://github.com/qaecology/wiki_public/coding_club_demos/parallel-r-demo.html) a link to a tutorial on parallel R.  
