@@ -7,7 +7,7 @@ This page contains information and links to resources on coding and statistics.
 [Using GIS software](#gis)  
 [Making a website](#websites)  
 [Version control with git](#usinggit)  
-[Reproducible R with remake](#usingremake)  
+[Reproducibility](#reproduce)  
 [Structured decision making](#sdmaking)  
 
 <a name="usingr"/>
@@ -47,10 +47,11 @@ This section contains links and resources/tips for using Stan. Much of this mate
 ## Version control with Git
 - [This](https://git-scm.com/book/en/v2) is the Git book and is worth reading if you want to use Git properly.
 
-<a name="usingremake"/>
+<a name="reproduce"/>
 
-## Reproducible R with remake
-- add some links
+## Reproducibility
+- [This](https://osf.io/zbwr4/wiki/home/) is a link to a modular syllabus for teaching undergrads about open science and reproducibility. It's not 100% finished yet but it's up on the open science framework for all to use and share. Despite the psychology focus, it's very relevant to ecology and could easily be adapted to ecological settings.
+- using remake.
 
 <a name="sdmaking"/>
 
