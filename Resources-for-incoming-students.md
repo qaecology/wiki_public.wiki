@@ -32,7 +32,7 @@ If you are looking for additional/alternative scholarships, the following links 
 - Unimelb [Scholarships page](https://futurestudents.unimelb.edu.au/admissions/scholarships)
   - Nested items
 - Approximate timeline and tips
-  - (Example: Commencing Semester 1 - 2017)
+  - (Example: MRS/RTP, Commencing Semester 1 - 2017)
     - Receive decision on admission: Mid-Oct, ~3 weeks after application deadline.
     - Receive decision on scholarships (MRS/RTP): Late-Oct, ~4 weeks after application deadline.
     - Offer lapse date:  Early-Nov. for MRS/RTP, Mid-Dec. for admission.  
