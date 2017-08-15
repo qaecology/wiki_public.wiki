@@ -2,7 +2,7 @@ This page contains information and links to resources on coding and statistics.
 
 ##### Table of Contents  
 [Using R](#usingr)  
-[General coding](#gencode)
+[General coding](#gencode)  
 [General statistics notes](#statsnotes)  
 [Models in Stan](#stanmodels)  
 [Using GIS software](#gis)  
