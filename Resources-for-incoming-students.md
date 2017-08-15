@@ -1,4 +1,4 @@
-##### Looking to study with QAEco? Here is a list of things that might be helpful
+#### Looking to study with QAEco? Here is a list of things that might be helpful
 [Applying to study with QAEco](#apply)  
 [Scholarship information](#scholarships)  
 [Settling in](#settlingin)  
