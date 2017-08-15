@@ -4,7 +4,6 @@ This is a list of resources for incoming students, particularly international st
 [Applying to study with QAEco](#apply)  
 [Scholarship information](#scholarships)  
 [Settling in](#settlingin)  
-[A third item](#itemthree)  
 
 <a name="apply"/>
 
@@ -30,7 +29,6 @@ All research degree applicants are automatically considered for Melbourne Resear
 
 If you are looking for additional/alternative scholarships, the following links may be useful:
 - Unimelb [Scholarships page](https://futurestudents.unimelb.edu.au/admissions/scholarships)
-  - Nested items
 - Approximate timeline and tips
   - (Example: MRS/RTP, Commencing Semester 1 - 2017)
     - Receive decision on admission: Mid-Oct, ~3 weeks after application deadline.
@@ -47,8 +45,3 @@ Top-Ups
 - Housing (temporary and long-term)
 - Banking
 - Useful campus resources
-
-<a name="itemthree"/>
-
-## A third item
-- Add information here
