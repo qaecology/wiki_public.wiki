@@ -21,7 +21,7 @@ This page contains information and links to resources on coding and statistics.
 <a name="gencode"/>
 
 ## General guides to coding
-- The [Software Carpentry](https://software-carpentry.org/) organisation run workshops on a range of topics, including version control, Unix, Python, and R. They have a list of lessons and material (freely available) on their [website](https://software-carpentry.org/lessons/), and regularly run workshops on campus through [Research Platforms](http://melbourne.resbaz.edu.au/).
+- The [Software Carpentry](https://software-carpentry.org/) organisation run workshops on a range of topics, including version control, Unix, Python, and R. They have a list of lessons and material (freely available) on their [website](https://software-carpentry.org/lessons/), and regularly run workshops on campus through [Research Platforms](http://melbourne.resbaz.edu.au/catalogue).
 
 <a name="statsnotes"/>
 
