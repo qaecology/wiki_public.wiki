@@ -57,7 +57,8 @@ This section contains links and resources/tips for using Stan. Much of this mate
 <a name="reproduce"/>
 
 ## Reproducibility
-- [This](https://osf.io/zbwr4/wiki/home/) is a link to a modular syllabus for teaching undergrads about open science and reproducibility. It's not 100% finished yet but it's up on the open science framework for all to use and share. Despite the psychology focus, it's very relevant to ecology and could easily be adapted to ecological settings.
+- [This](https://osf.io/zbwr4/wiki/home/) is a link to a modular syllabus for teaching undergrads about open science and reproducibility. It's not 100% finished yet but it's up on the open science framework for all to use and share. Despite the psychology focus, it's very relevant to ecology and could easily be adapted to ecological settings.  
+- [A brief comment](http://www.nature.com/news/why-14-ecology-labs-teamed-up-to-watch-grass-grow-1.22457) on how reproducibility ideas might be (and are) applied to ecology.
 - [This](https://github.com/ropenscilabs/remake-tutorial) is a tutorial on the [remake](https://github.com/richfitz/remake) package.
 
 <a name="sdmaking"/>
