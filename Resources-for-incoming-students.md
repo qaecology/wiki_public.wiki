@@ -26,7 +26,8 @@ Please do be aware of application deadlines (which can be found on the three lin
 All research degree applicants are automatically considered for Melbourne Research Scholarships (MRS) and Australian Government Research Training Program (RTP) Scholarships, for details see [here](https://studenteforms.app.unimelb.edu.au/apex/f?p=153:2:0:::2:P2_ID:641).
 
 If you are looking for additional/alternative scholarships, the following links may be useful:
-- Unimelb [Scholarships page](https://futurestudents.unimelb.edu.au/admissions/scholarships)
+- Unimelb [Scholarships page](https://futurestudents.unimelb.edu.au/admissions/scholarships)  
+- The Australian Government [website](https://internationaleducation.gov.au/Pages/default.aspx) for international students has some useful information, as well as a [list of other useful websites](https://internationaleducation.gov.au/endeavour%20program/scholarships-and-fellowships/other-international-scholarships/pages/useful-websites.aspx).  
 - Approximate timeline and tips
   - (Example: MRS/RTP, Commencing Semester 1 - 2017)
     - Receive decision on admission: Mid-Oct, ~3 weeks after application deadline.
