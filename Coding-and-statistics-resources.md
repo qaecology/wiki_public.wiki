@@ -57,6 +57,7 @@ This section contains links and resources/tips for using Stan. Much of this mate
 <a name="reproduce"/>
 
 ## Reproducibility
+- We encourage everyone to check out the [Open Science Framework](https://osf.io/). The OSF is a place to organise projects and collaborators, and has countless options for access permissions, project wikis, and publishing (e.g. adding a DOI to a time-stamped version of your project). The OSF provides some storage, and links directly to a range of other storage options (e.g. figshare, GitHub, Google Drive). The OSF is supported by the [Center for Open Science](https://cos.io/), who provide heaps of training and workshops on using the OSF (and on reproducibility and openness more broadly).  
 - [This](https://osf.io/zbwr4/wiki/home/) is a link to a modular syllabus for teaching undergrads about open science and reproducibility. It's not 100% finished yet but it's up on the open science framework for all to use and share. Despite the psychology focus, it's very relevant to ecology and could easily be adapted to ecological settings.  
 - [A brief comment](http://www.nature.com/news/why-14-ecology-labs-teamed-up-to-watch-grass-grow-1.22457) on how reproducibility ideas might be (and are) applied to ecology.
 - [This](https://github.com/ropenscilabs/remake-tutorial) is a tutorial on the [remake](https://github.com/richfitz/remake) package.
