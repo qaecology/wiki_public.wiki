@@ -1,1 +1,1 @@
-[QAEco website](https://qaeco.com/) | [Wiki homepage](https://github.com/qaecology/wiki_public/wiki) | [QAEco private wiki](https://github.com/qaecology/wiki_private/wiki)
+<p style="text-align: center;"> [QAEco website](https://qaeco.com/) | [QAEco public wiki](https://github.com/qaecology/wiki_public/wiki) | [QAEco private wiki](https://github.com/qaecology/wiki_private/wiki) </p>
