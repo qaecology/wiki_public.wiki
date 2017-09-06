@@ -14,7 +14,8 @@ This page contains information and links to resources on coding and statistics.
 <a name="usingr"/>
 
 ## Using R
-- [Basic introduction to R](http://www.datacarpentry.org/R-ecology-lesson/) prepared by [Data Carpentry](http://www.datacarpentry.org/)
+- [Basic introduction to R](http://www.datacarpentry.org/R-ecology-lesson/) prepared by [Data Carpentry](http://www.datacarpentry.org/).
+- [R for cats](https://rforcats.net/) is a light-hearted introduction to R.
 - A [tutorial](https://htmlpreview.github.io/?https://github.com/qaecology/wiki_public/blob/master/coding_club_demos/parallel-r-demo.html) on parallel R.  
 - A [tutorial](https://github.com/egouldo/Reproducible-Toy/blob/master/vignettes/dplyr_demo_ecol_data.md) on using dplyr and tidyr.  
 
