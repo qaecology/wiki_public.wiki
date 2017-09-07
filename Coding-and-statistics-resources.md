@@ -54,6 +54,7 @@ This section contains links and resources/tips for using Stan. Much of this mate
 
 ## Version control with Git
 - [This](https://git-scm.com/book/en/v2) is the Git book and is worth reading if you want to use Git properly.
+- you can request a GitHub 'educational discount' and get free private repositories, via [this link](https://education.github.com/discount_requests/new)
 
 <a name="reproduce"/>
 
