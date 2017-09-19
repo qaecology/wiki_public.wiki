@@ -16,8 +16,10 @@ This page contains information and links to resources on coding and statistics.
 ## Using R
 - [Basic introduction to R](http://www.datacarpentry.org/R-ecology-lesson/) prepared by [Data Carpentry](http://www.datacarpentry.org/).
 - [R for cats](https://rforcats.net/) is a light-hearted introduction to R.
+- [R for Data Science](http://r4ds.had.co.nz/) is a comprehensive introduction to R.
 - A [tutorial](https://htmlpreview.github.io/?https://github.com/qaecology/wiki_public/blob/master/coding_club_demos/parallel-r-demo.html) on parallel R.  
 - A [tutorial](https://github.com/egouldo/Reproducible-Toy/blob/master/vignettes/dplyr_demo_ecol_data.md) on using dplyr and tidyr.  
+- [Tidyverse documentation](https://www.tidyverse.org/), comprehensive documentation and worked examples for pretty much all of the Tidyverse/Hadley Wickham packages, including [tidyR](http://tidyr.tidyverse.org/), [dplyr](dplyr.tidyverse.org), [ggplot2](ggplot2.tidyverse.org/), [readr](http://readr.tidyverse.org/), [readxl](readxl.tidyverse.org), and [purrr](http://purrr.tidyverse.org/). Some of it is hidden, but try packagename.tidyverse.org and you might find it.
 
 <a name="gencode"/>
 
