@@ -19,7 +19,7 @@ This page contains information and links to resources on coding and statistics.
 - [R for Data Science](http://r4ds.had.co.nz/) is a comprehensive introduction to R.
 - A [tutorial](https://htmlpreview.github.io/?https://github.com/qaecology/wiki_public/blob/master/coding_club_demos/parallel-r-demo.html) on parallel R.  
 - A [tutorial](https://github.com/egouldo/Reproducible-Toy/blob/master/vignettes/dplyr_demo_ecol_data.md) on using dplyr and tidyr.  
-- [Tidyverse documentation](https://www.tidyverse.org/), comprehensive documentation and worked examples for pretty much all of the Tidyverse/Hadley Wickham packages, including [tidyR](http://tidyr.tidyverse.org/), [dplyr](http://dplyr.tidyverse.org), [ggplot2](http://ggplot2.tidyverse.org/), [readr](http://readr.tidyverse.org/), [readxl](http://readxl.tidyverse.org), and [purrr](http://purrr.tidyverse.org/). Some of it is hidden, but try "packagename.tidyverse.org" and you might find it.
+- [Tidyverse documentation](https://www.tidyverse.org/), comprehensive documentation and worked examples for pretty much all of the Tidyverse/Hadley Wickham packages, including [tidyr](http://tidyr.tidyverse.org/), [dplyr](http://dplyr.tidyverse.org), [ggplot2](http://ggplot2.tidyverse.org/), [readr](http://readr.tidyverse.org/), [readxl](http://readxl.tidyverse.org), and [purrr](http://purrr.tidyverse.org/). Some of it is hidden, but try "packagename.tidyverse.org" and you might find it.
 
 <a name="gencode"/>
 
