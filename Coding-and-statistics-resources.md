@@ -50,7 +50,10 @@ This section contains links and resources/tips for using Stan. Much of this mate
 <a name="websites"/>
 
 ## Making a website
-- links
+- For the unadventurous, try [blogdown](https://bookdown.org/yihui/blogdown/) as it ties in with the R/RMarkdown ecosystem
+- [Hugo](https://gohugo.io/), which blogdown is built on
+  - plenty of pre-prepared [themes](https://themes.gohugo.io/); the [academic theme](https://themes.gohugo.io/academic/) seems to be popular for some reason...
+- [netlify](https://www.netlify.com/) for free hosting and CI of a hugo/jekyll/whatever-based website
 
 <a name="usinggit"/>
 
