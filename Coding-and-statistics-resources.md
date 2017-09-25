@@ -1,6 +1,7 @@
 This page contains information and links to resources on coding and statistics.
 
 ##### Table of Contents  
+[Research tools](#restools)  
 [Using R](#usingr)  
 [General coding](#gencode)  
 [General statistics notes](#statsnotes)  
@@ -10,6 +11,11 @@ This page contains information and links to resources on coding and statistics.
 [Version control with git](#usinggit)  
 [Reproducibility](#reproduce)  
 [Structured decision making](#sdmaking)  
+
+<a name="restools"/>
+
+## Research tools
+- The university has a [series of blog posts](http://blogs.unimelb.edu.au/23researchthings/) on digital tools relevant to research. These posts cover data management, referencing, literature searches, statistical software, and more. Worth a look.
 
 <a name="usingr"/>
 
