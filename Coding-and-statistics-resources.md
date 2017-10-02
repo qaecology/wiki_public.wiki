@@ -86,4 +86,5 @@ This section contains links and resources/tips for using Stan. Much of this mate
 <a name="sdmaking"/>
 
 ## Introduction to structured decision making
-- add some links
+- [Here](http://www.uvm.edu/rsenr/vtcfwru/spreadsheets/?Page=sdm/sdm.htm) is a link to an online course in structured decision making, hosted by The University of Vermont. This course is free and has plenty of practical advice on implementing structured decision making.
+- [This](http://au.wiley.com/WileyCDA/WileyTitle/productCd-1444333410.html) book and [this](http://onlinelibrary.wiley.com/doi/10.1111/cobi.12165/abstract) paper by Robin Gregory and colleagues are recommended by several QAEco members as useful resources if you're interested in structured decision making.
