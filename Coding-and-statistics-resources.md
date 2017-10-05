@@ -45,7 +45,7 @@ This page contains information and links to resources on coding and statistics.
 ## General statistics notes
 - [Video lectures](https://www.youtube.com/watch?v=WFv2vS8ESkk) by Richard McElreath, author of the book Statistical Rethinking.  
 - Information on [design matrices](http://genomicsclass.github.io/book/pages/expressing_design_formula.html) for fixed or random effects parameters here.  
-- [A Powerpoint presentation](https://github.com/qaecology/wiki_public/cde86b8d/coding_club_demos/reading-equations.pdf) on reading and writing regression equations. From the QAEco Coding & Math Club session on Oct 5 2017.  
+- [A Powerpoint presentation](files/reading-equations.pdf "Reading equations") on reading and writing regression equations. From the QAEco Coding & Math Club session on Oct 5 2017.  
 
 <a name="stanmodels"/>
 
