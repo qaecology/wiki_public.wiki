@@ -39,6 +39,7 @@ This page contains information and links to resources on coding and statistics.
 
 ## General guides to coding
 - Why should you bother learning to write code? [This article](http://www.nature.com/nature/journal/v541/n7638/full/nj7638-563a.html) in Nature discusses the benefits of coding for research and has several links to workshops and online courses that assume no prior knowledge of coding.  
+- [This](https://peerj.com/collections/50-practicaldatascistats/) PeerJ preprint collection has articles on practical data science. These cover topics such as version control, data sharing, decluttering R workflows, and data management in R.  
 - The [Software Carpentry](https://software-carpentry.org/) organisation run workshops on a range of topics, including version control, Unix, Python, and R. They have a list of lessons and material (freely available) on their [website](https://software-carpentry.org/lessons/), and regularly run workshops on campus through [Research Platforms](http://melbourne.resbaz.edu.au/catalogue).
 
 <a name="statsnotes"/>
