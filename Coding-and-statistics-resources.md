@@ -63,6 +63,7 @@ This section contains links and resources/tips for using Stan. Much of this mate
 
 ## Using GIS software
 - A [tutorial](https://cdn.rawgit.com/qaecology/wiki_public/cde86b8d/coding_club_demos/RSwithR.html) on remote sensing in R.  
+- A twelve-part [online course](https://data.cdrc.ac.uk/tutorial/an-introduction-to-spatial-data-analysis-and-visualisation-in-r) covering spatial data analysis and visualisation in R.
 
 <a name="websites"/>
 
