@@ -10,8 +10,8 @@ This page contains information and links to resources on coding and statistics.
 [Making a website](#websites)  
 [Version control with git](#usinggit)  
 [Reproducibility](#reproduce)  
-[Structured decision making](#sdmaking)
-[Introduction to *unmarked*](#unmarked)  
+[Structured decision making](#sdmaking)  
+[Introduction to *unmarked*](#unmarked)   
 
 <a name="restools"/>
 
