@@ -10,7 +10,8 @@ This page contains information and links to resources on coding and statistics.
 [Making a website](#websites)  
 [Version control with git](#usinggit)  
 [Reproducibility](#reproduce)  
-[Structured decision making](#sdmaking)  
+[Structured decision making](#sdmaking)
+[Introduction to *unmarked*](#unmarked)  
 
 <a name="restools"/>
 
@@ -94,3 +95,8 @@ This section contains links and resources/tips for using Stan. Much of this mate
 ## Introduction to structured decision making
 - [Here](http://www.uvm.edu/rsenr/vtcfwru/spreadsheets/?Page=sdm/sdm.htm) is a link to an online course in structured decision making, hosted by The University of Vermont. This course is free and has plenty of practical advice on implementing structured decision making.
 - [This](http://au.wiley.com/WileyCDA/WileyTitle/productCd-1444333410.html) book and [this](http://onlinelibrary.wiley.com/doi/10.1111/cobi.12165/abstract) paper by Robin Gregory and colleagues are recommended by several QAEco members as useful resources if you're interested in structured decision making.
+
+<a name="unmarked"/>
+
+## Introduction to *unmarked*
+- [Here](https://cdn.rawgit.com/Doi90/lodestar/0ee30ccb/unmarked/unmarked.html) is a guide to fitting occupancy models with imperfect detection with the *unmarked* R package.
