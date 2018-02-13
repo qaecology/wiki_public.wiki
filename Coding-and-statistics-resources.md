@@ -36,6 +36,7 @@ This page contains information and links to resources on coding and statistics.
 
   *Some of it is hidden, but try "packagename.tidyverse.org" and you might find it.*
 - [An introduction and guides](https://zoonproject.github.io/zoontutorials/) to zoon, an R package to build, share, and test species distribution models. If you want to know more about the zoon project, check out [this paper](http://onlinelibrary.wiley.com/doi/10.1111/2041-210X.12858/abstract).
+- [A work-in-progress repository for Introductory R resources](https://github.com/AugustHao/Augusts_R_beginner_workshop) maintained at QAEco.
 
 <a name="gencode"/>
 
