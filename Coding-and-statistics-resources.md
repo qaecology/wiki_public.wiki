@@ -6,7 +6,7 @@ This page contains information and links to resources on coding and statistics.
 [General coding](#gencode)  
 [General statistics notes](#statsnotes)  
 [Models in Stan](#stanmodels)  
-[Using GIS software](#gis)  
+[Spatial data](#spatial)  
 [Making a website](#websites)  
 [Version control with git](#usinggit)  
 [Reproducibility](#reproduce)  
@@ -63,11 +63,12 @@ This section contains links and resources/tips for using Stan. Much of this mate
 
 **Note** if you are a Mac user and have upgraded to R 3.4.0 or higher, and Stan is spitting out a generic error message, something like 'C++ exception', then you need to try reinstalling rstan from source.
 
-<a name="gis"/>
+<a name="spatial"/>
 
-## Using GIS software
+## Working with spatial data  
 - A [tutorial](https://cdn.rawgit.com/qaecology/wiki_public/cde86b8d/coding_club_demos/RSwithR.html) on remote sensing in R.  
-- A twelve-part [online course](https://data.cdrc.ac.uk/tutorial/an-introduction-to-spatial-data-analysis-and-visualisation-in-r) covering spatial data analysis and visualisation in R.
+- A twelve-part [online course](https://data.cdrc.ac.uk/tutorial/an-introduction-to-spatial-data-analysis-and-visualisation-in-r) covering spatial data analysis and visualisation in R.  
+- The [spatial@Melbourne initiative](http://spatial.unimelb.edu.au/) is relevant to anyone interested in spatial data analysis  
 
 <a name="websites"/>
 
