@@ -83,6 +83,7 @@ This section contains links and resources/tips for using Stan. Much of this mate
 ## Version control with Git
 - [This](https://git-scm.com/book/en/v2) is the Git book and is worth reading if you want to use Git properly.
 - you can request a GitHub 'educational discount' and get free private repositories, via [this link](https://education.github.com/discount_requests/new)
+- [Here](https://cdn.rawgit.com/Doi90/lodestar/377f7fc5/RStudio_Git_Setup/Version_control_with_RStudio.html) is the guide to version control with RStudio from the Coding Club session on 19/04/2018.
 
 <a name="reproduce"/>
 
