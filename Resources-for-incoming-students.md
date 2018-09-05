@@ -71,13 +71,42 @@ Airbnb: convenient option for short-term temporary housing upon your arrival htt
 As a general advice, do not sign and pay for a long-term contract prior to your arrival. You might want to secure at least a temporary housing for your first 2-4 weeks in Melbourne, so that you can explore around and find your suitable long-term housing stress-free.  
 
 - #### Setup your bank account overseas
+    - Have your bank account set up online before your departure, since having a bank account will make many things easier (e.g. house renting). Otherwise, setting up an account on-site can be quite a burden and requires lots of forms of ID and an address. 
 
-- #### Financially prepared
+There are four major banks in Australia with whom you can set up a bank account online prior to arriving in Australia. Commbank and NAB have the closest branch on campus at the University of Melbourne Parkville campus but there are several other banking options.  
 
+There are several websites which can be useful for learning how to open a bank account in Australia such as currencyshop. https://www.thecurrencyshop.com.au/guides/how-to-open-a-bank-account-in-australia-from-overseas  
+
+- #### Financial preparedness
+    - Aside from setting up your bank account in Australia, being financially prepared to move can be quite daunting. Often it is unclear when you will receive your scholarship payment and travel expenses to get yourself set up in Melbourne. You can find the scholarship payment schedule on the University of Melbourne website here: http://ask.unimelb.edu.au/app/answers/detail/a_id/5987/~/scholarships---payment-dates  
+
+The fortnightly pay period dates get updated each year so you can keep up with when your scholarship will be paid out. Travel expenses and your first fortnightly stipend is paid the fortnight after your official start dates. This may result in up to two or three weeks after you begin before you start getting regular income. If you face financial hardship due to this delay period, the University of Melbourne does offer small short-term student loans to newly enrolled students which are interest free for six-months. You can find more information about financial aid for students here: https://services.unimelb.edu.au/finaid/loans/uni  
 
 ### After arriving Melbourne
 
-- #### Mobile, Myki, Banking essentials
+- #### Transportation, Mobile, Banking essentials
+    - University of Melbourne provides free airport pick-up for incoming international student arriving from overseas. Remember to book it at least three days before your departure (https://services.unimelb.edu.au/international/life-and-study/apply-for-airport-pickup).   
+
+There are three major mobile service providers in Australia: Telstra, Optus, and Vodafone. Upon your arrival, you might want to purchase a pre-paid SIM card with mobile data plan (available at airport), as most services you are going to apply for require having a contact number. Once you settle down and have your bank account and residential address ready, you may switch to post-paid contracts. Note that if you will do field work in the future, signal coverage will be a concern when you choose your mobile service provider. 
+
+Visit local bank branches to activate your bank account as soon as you arrive in Melbourne, so that the account can be used for receiving stipends and making payments. It is also useful to apply for your Australian tax file number soon after arrival, as you will need the number for various financial documents and procedures. 
 - #### Induction, meet your office desk and mates
+    - You will meetup with administrative staff in QAEco and School of BioSciences for your official induction (both offices will arrange a date with you sometime after your accepting the offer). In QAEco induction, you will go through several documents, be shown around the lab space and to your office desk. Your personal computer will be delivered and installed on an arranged date after your induction. 
 - #### Lab, University, BioPS events welcome you
-- #### Find your long-term housing
+    - There are several university groups, lab events and graduate groups which may be of interest to new and incoming students and ECRs. There are also some useful websites which may aid in locating and connecting to people with similar hobbies, clubs, meetup groups and activities around Melbourne.  
+
+Lab: 
+
+To engage with the lab before and after arriving at the group there are several channels.  
+
+1. The group email lists: incoming students and ECRs will automatically be added to the group email lists. This list is often important for sharing group events and seminars.  
+
+2. The lab slack conversation. Slack is a messaging tool which can be used as a forum for many conversations and branches of discussion. QAEco has a group slack conservation which also has several other branches associated with specific activities people are interested in.  
+
+3. Social calendar on the Qaeco wiki: the social calendar can be synced with you own calendar using the following step (insert hyperlink to word document with steps). This calendar will keep you up to date on social events and lab events. Things like running club, lab meeting, reading group, coding club and crafternoons will be shown on the social calendar (insert hyperlink to social calendar) 
+
+4. Lab meeting: Our weekly lab meeting is possibly the best place to hear about upcoming events, conferences and activities going on within the lab. This is held every Thursday at 11 am in G26 
+
+BioPS and other university groups:  
+
+BioPS is the BioSciences Postgraduate Society. BioPS hosts monthly events for postgraduate students in the school of Biosciences. These can be education or social and always including free beverages and pizza. Past events include workshops on science communication and how to write manuscripts as well as more social events such as games nights and our annual bake your research evening. You can join the BioPS emailing list here and join our facebook page to hear all about the events.  
