@@ -46,20 +46,20 @@ Top-Ups
 ## Settling in
 ### Before arriving Melbourne
 
-#### Arrange your induction to QAEco
+- #### Arrange your induction to QAEco
 
-#### Find your temporary housing
+- #### Find your temporary housing
 
-#### Get in touch with your buddy :-)
+- #### Get in touch with your buddy :-)
 
-#### Setup your bank account overseas
+- #### Setup your bank account overseas
 
-#### Financially prepared
+- #### Financially prepared
 
 
 ### After arriving Melbourne
 
-#### Mobile, Myki, Banking essentials
-#### Induction, meet your office desk and mates
-#### Lab, University, BioPS events welcome you
-#### Find your long-term housing
+- #### Mobile, Myki, Banking essentials
+- #### Induction, meet your office desk and mates
+- #### Lab, University, BioPS events welcome you
+- #### Find your long-term housing
