@@ -1,7 +1,10 @@
 #### Looking to study with QAEco? Here is a list of things that might be helpful
 [Applying to study with QAEco](#apply)  
 [Scholarship information](#scholarships)  
+
+#### Officially joining QAEco? Welcome! Here is some useful information for your settling in Melbourne
 [Settling in](#settlingin)  
+
 
 <a name="apply"/>
 
@@ -41,6 +44,22 @@ Top-Ups
 <a name="settlingin"/>
 
 ## Settling in
-- Housing (temporary and long-term)
-- Banking
-- Useful campus resources
+### Before arriving Melbourne
+
+#### Arrange your induction to QAEco
+
+#### Find your temporary housing
+
+#### Get in touch with your buddy :-)
+
+#### Setup your bank account overseas
+
+#### Financially prepared
+
+
+### After arriving Melbourne
+
+#### Mobile, Myki, Banking essentials
+#### Induction, meet your office desk and mates
+#### Lab, University, BioPS events welcome you
+#### Find your long-term housing
