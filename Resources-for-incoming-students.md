@@ -47,7 +47,6 @@ Top-Ups
 ### Before arriving Melbourne
 - #### Get in touch with your buddy :-)
     - Your buddy is someone from the QAEco group assigned to you prior to your arrival who you can ask any important questions. This person will be a part of your peer group or cohort. For example, incoming masters students will be paired with another first or second year masters student who has been a part of the group for some time, same for PhD students etc.  
-
 Our amazing administration team will connect you and your buddy via email and then all you need to do is make contact. The buddy system is intended as a two-way relationship, so you can ask your buddy anything you want about joining QAEco and your buddy will also engage with you when you arrive. This is also an opportunity to ask some of the questions you may not want to ask your supervisors or feel they will not know the answers to. 
 
 - #### Find your temporary housing
