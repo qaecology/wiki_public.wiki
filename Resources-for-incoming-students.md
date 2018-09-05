@@ -50,6 +50,26 @@ Top-Ups
 Our amazing administration team will connect you and your buddy via email and then all you need to do is make contact. The buddy system is intended as a two-way relationship, so you can ask your buddy anything you want about joining QAEco and your buddy will also engage with you when you arrive. This is also an opportunity to ask some of the questions you may not want to ask your supervisors or feel they will not know the answers to. 
 
 - #### Find your temporary housing
+    - Finding housing in Melbourne can be difficult if you are moving here for the first time, from a different country or if you don’t know anyone in the city. We would recommend asking your supervisor to send around an email letting everyone in the lab know you are coming in case anyone needs a roommate. If you don’t have any luck within the group there are several websites that can be useful for finding temporary or permanent accommodation.  
+
+A very useful avenue for finding out about accommodation in Melbourne is the University of Melbourne website. This can lead you to several links with information about living and renting in Melbourne as well as living costs and how to protect yourself against from rental scams.  
+
+https://study.unimelb.edu.au/your-experience/accommodation/understanding-accommodation-options  
+
+Several other useful websites for finding temporary or permanent accommodation and roommates.  
+
+Gum Tree: Gum tree is an online classified advertisement and community website used in Australia. Flatmate wanted advertisements and rooms available are often advertised here. Can be useful also for finding housing stuff to get yourself set up when you get here: https://www.gumtree.com.au/  
+
+Flatmates.com.au: (description)  https://flatmates.com.au/melbourne  
+
+Flatmate Finder: (description) https://www.flatmatefinders.com.au/ 
+
+Realestate.com.au: (description) https://www.realestate.com.au/share/melbourne-3000  
+
+Airbnb: convenient option for short-term temporary housing upon your arrival https://www.airbnb.com.au 
+
+As a general advice, do not sign and pay for a long-term contract prior to your arrival. You might want to secure at least a temporary housing for your first 2-4 weeks in Melbourne, so that you can explore around and find your suitable long-term housing stress-free.  
+
 - #### Setup your bank account overseas
 
 - #### Financially prepared
