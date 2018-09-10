@@ -52,19 +52,17 @@ Top-Ups
     - Finding housing in Melbourne can be difficult if you are moving here for the first time, from a different country or if you don’t know anyone in the city. We would recommend asking your supervisor to send around an email letting everyone in the lab know you are coming in case anyone needs a roommate. If you don’t have any luck within the group there are several websites that can be useful for finding temporary or permanent accommodation.<br/> 
 A very useful avenue for finding out about accommodation in Melbourne is the University of Melbourne [website](https://study.unimelb.edu.au/your-experience/accommodation/understanding-accommodation-options). This can lead you to several links with information about living and renting in Melbourne as well as living costs and how to protect yourself against from rental scams.<br/><br/>
 Several other useful websites for finding temporary or permanent accommodation and roommates.<br/>  
-Gum Tree: Gum tree is an online classified advertisement and community website used in Australia. Flatmate wanted advertisements and rooms available are often advertised here. Can be useful also for finding housing stuff to get yourself set up when you get [here](https://www.gumtree.com.au/)<br/>
-[Flatmates.com.au](https://flatmates.com.au/melbourne): (description)<br/>
-[Flatmate Finder](https://www.flatmatefinders.com.au/): (description)<br/>
-[Realestate.com.au](https://www.realestate.com.au/share/melbourne-3000): (description)<br/>
+Gum Tree: Gum tree is an online classified advertisement and community website used in Australia. Flatmate wanted advertisements and rooms available are often advertised here. Can be useful also for finding housing stuff to get yourself set up when you get [here](https://www.gumtree.com.au/)<br/><br/>
+[Flatmates.com.au](https://flatmates.com.au/melbourne): (description)<br/><br/>
+[Flatmate Finder](https://www.flatmatefinders.com.au/): (description)<br/><br/>
+[Realestate.com.au](https://www.realestate.com.au/share/melbourne-3000): (description)<br/><br/>
 [Airbnb](https://www.airbnb.com.au): convenient option for short-term temporary housing upon your arrival  
-As a general advice, do not sign and pay for a long-term contract prior to your arrival. You might want to secure at least a temporary housing for your first 2-4 weeks in Melbourne, so that you can explore around and find your suitable long-term housing stress-free.<br/> 
+As a general advice, do not sign and pay for a long-term contract prior to your arrival. You might want to secure at least a temporary housing for your first 2-4 weeks in Melbourne, so that you can explore around and find your suitable long-term housing stress-free.<br/><br/>
 
 - #### Setup your bank account overseas
-    - Have your bank account set up online before your departure, since having a bank account will make many things easier (e.g. house renting). Otherwise, setting up an account on-site can be quite a burden and requires lots of forms of ID and an address. 
-
-There are four major banks in Australia with whom you can set up a bank account online prior to arriving in Australia. Commbank and NAB have the closest branch on campus at the University of Melbourne Parkville campus but there are several other banking options.  
-
-There are several websites which can be useful for learning how to open a bank account in Australia such as currencyshop. https://www.thecurrencyshop.com.au/guides/how-to-open-a-bank-account-in-australia-from-overseas  
+    - Have your bank account set up online before your departure, since having a bank account will make many things easier (e.g. house renting). Otherwise, setting up an account on-site can be quite a burden and requires lots of forms of ID and an address.<br/><br/> 
+There are four major banks in Australia with whom you can set up a bank account online prior to arriving in Australia. Commbank and NAB have the closest branch on campus at the University of Melbourne Parkville campus but there are several other banking options.<br/><br/>
+There are several websites which can be useful for learning how to open a bank account in Australia such as currencyshop. https://www.thecurrencyshop.com.au/guides/how-to-open-a-bank-account-in-australia-from-overseas<br/><br/>  
 
 - #### Financial preparedness
     - Aside from setting up your bank account in Australia, being financially prepared to move can be quite daunting. Often it is unclear when you will receive your scholarship payment and travel expenses to get yourself set up in Melbourne. You can find the scholarship payment schedule on the University of Melbourne website here: http://ask.unimelb.edu.au/app/answers/detail/a_id/5987/~/scholarships---payment-dates  
