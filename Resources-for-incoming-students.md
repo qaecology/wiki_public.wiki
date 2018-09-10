@@ -79,7 +79,7 @@ Visit local bank branches to activate your bank account as soon as you arrive in
 - #### Lab, University, BioPS events welcome you
     - There are several university groups, lab events and graduate groups which may be of interest to new and incoming students and ECRs. There are also some useful websites which may aid in locating and connecting to people with similar hobbies, clubs, meetup groups and activities around Melbourne.<br/><br/>
 Lab:<br/><br/>
-To engage with the lab before and after arriving at the group there are several channels.<br/><br/>
+To engage with the lab before and after arriving at the group there are several channels.<br/><br/>  
 1. The group email lists: incoming students and ECRs will automatically be added to the group email lists. This list is often important for sharing group events and seminars.<br/><br/>
 2. The lab slack conversation. Slack is a messaging tool which can be used as a forum for many conversations and branches of discussion. QAEco has a group slack conservation which also has several other branches associated with specific activities people are interested in.<br/><br/>
 3. Social calendar on the Qaeco wiki: the social calendar can be synced with you own calendar using the following step (insert hyperlink to word document with steps). This calendar will keep you up to date on social events and lab events. Things like running club, lab meeting, reading group, coding club and crafternoons will be shown on the social calendar (insert hyperlink to social calendar)<br/><br/>
