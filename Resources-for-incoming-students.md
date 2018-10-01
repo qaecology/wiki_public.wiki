@@ -1,8 +1,8 @@
-#### Looking to study with QAEco? Here is a list of things that might be helpful
+### Looking to study with QAEco? Here is a list of things that might be helpful
 [Applying to study with QAEco](#apply)  
 [Scholarship information](#scholarships)  
 
-#### Officially joining QAEco? Welcome! Here is some useful information for your settling in Melbourne
+### Officially joining QAEco? Welcome! Here are some useful information for your settling in Melbourne and starting your life in QAEco. Give it a read before your arrival, and feel free to get in touch with us (read below). We are happy to support your transition to make it nice and smooth! 
 [Settling in](#settlingin)  
 
 
