@@ -18,11 +18,7 @@ You can find information for a coursework/research degree at The University of M
 
 Each of the webpage above has detailed information about eligibility, how and when to apply, and expected time to be notified application outcome. Please do read carefully before you proceed with [online application](https://futurestudents.unimelb.edu.au/admissions/applications/research).
 
-Please do be aware of application deadlines (which can be found on the three links above), as they are approaching rapidly. For commencing Semester 1, 2018, the application deadlines are as following:
-
-- international research (PhD, MPhil) students: 30 September 2017
-- domestic research (PhD, MPhil) students: 31 October 2017
-- all coursework Masters students: 30 November 2017
+Please do be aware of application deadlines (which can be found on the three links above), as they are approaching rapidly. 
 <a name="scholarships"/>
 
 ## Scholarships
@@ -78,40 +74,36 @@ Visit local bank branches to activate your bank account as soon as you arrive in
     - You will meetup with administrative staff in QAEco and School of BioSciences for your official induction (both offices will arrange a date with you sometime after your accepting the offer). In QAEco induction, you will go through several documents, be shown around the lab space and to your office desk. Your personal computer will be delivered and installed on an arranged date after your induction. 
 - #### Lab, University, BioPS events welcome you
     - There are several university groups, lab events and graduate groups which may be of interest to new and incoming students and ECRs. There are also some useful websites which may aid in locating and connecting to people with similar hobbies, clubs, meetup groups and activities around Melbourne.<br/><br/> 
-Lab:<br/><br/>
-To engage with the lab before and after arriving at the group there are several channels.<br/><br/>  
-  1. The group email lists: incoming students and ECRs will automatically be added to the group email lists. This list is often important for sharing group events and seminars.<br/><br/>
-  2. The lab slack conversation. Slack is a messaging tool which can be used as a forum for many conversations and branches of discussion. QAEco has a group slack conservation which also has several other branches associated with specific activities people are interested in.<br/><br/>
-  3. Social calendar on the Qaeco wiki: the social calendar can be synced with you own calendar using the following step (insert hyperlink to word document with steps). This calendar will keep you up to date on social events and lab events. Things like running club, lab meeting, reading group, coding club and crafternoons will be shown on the social calendar (insert hyperlink to social calendar)<br/><br/>
-  4. Lab meeting: Our weekly lab meeting is possibly the best place to hear about upcoming events, conferences and activities going on within the lab. This is held every Thursday at 11 am in G26.<br/><br/>  
-- BioPS and other university groups:<br/><br/>
+**Lab**: To engage with the lab before and after arriving at the group there are several channels.<br/><br/>  
+  - The group email lists: incoming students and ECRs will automatically be added to the group email lists. This list is often important for sharing group events and seminars.<br/><br/>
+  - The lab slack conversation. Slack is a messaging tool which can be used as a forum for many conversations and branches of discussion. QAEco has a group slack conservation which also has several other branches associated with specific activities people are interested in.<br/><br/>
+  - Social calendar on the Qaeco wiki: the social calendar can be synced with you own calendar using the following step (insert hyperlink to word document with steps). This calendar will keep you up to date on social events and lab events. Things like running club, lab meeting, reading group, coding club and crafternoons will be shown on the social calendar (insert hyperlink to social calendar)<br/><br/>
+  - Lab meeting: Our weekly lab meeting is possibly the best place to hear about upcoming events, conferences and activities going on within the lab. This is held every Thursday at 11 am in G26.<br/><br/>
+**BioPS and other university groups**:<br/><br/>
   - BioPS is the BioSciences Postgraduate Society. BioPS hosts monthly events for postgraduate students in the school of Biosciences. These can be education or social and always including free beverages and pizza. Past events include workshops on science communication and how to write manuscripts as well as more social events such as games nights and our annual bake your research evening. You can join the BioPS emailing list here and join our facebook page to hear all about the events.  
 
 - #### Healthcare
-
-University Health Service
+    - University Health Service <br/><br/>
 The University of Melbourne has a great health service which you can use as your general practice. It
 is located on 138-146 Cardigan St, Carlton VIC 3053 and appointments can be made using
-your student (or staff) ID on the university of Melbourne health service website
-https://services.unimelb.edu.au/health/about/appointment . If you are studying under and
+your student (or staff) ID on the university of Melbourne health service website [here](https://services.unimelb.edu.au/health/about/appointment). If you are studying under and
 international scholarship or a Melbourne university research scholarship your insurance covers the
-cost of visits. If you are a resident or citizen of Australia, you are covered under Medicare.
-Ambulance insurance
+cost of visits. If you are a resident or citizen of Australia, you are covered under Medicare.<br/><br/>  
+    - Ambulance insurance<br/><br/>
 Whilst your scholarships and Medicare cover you for health services and general medical care, they
 will not cover you for ambulances. We all hope we will not have an accident, but it is essential that
 you have ambulance insurance coming into Australia. Check that your scholarship covers all medical
 expenditures including ambulance. If it doesn’t, make sure you purchase ambulance insurances. It is
 very cheap for three years of ambulance insurance and obnoxiously expensive to pay for an
-ambulance if you don’t have any insurance (we are talking thousands for small journeys). Ambulance
-Victoria is the easiest way to get insured : https://www.ambulance.vic.gov.au/
-University Dental Clinic
+ambulance if you don’t have any insurance (we are talking thousands for small journeys). [Ambulance
+Victoria](https://www.ambulance.vic.gov.au/) is the easiest way to get insured.<br/><br/>
+     - University Dental Clinic <br/><br/>
 The University of Melbourne also has a dental check-ups clinic run by the school of dentistry.
 Dentists can be very expensive, however, as a staff or student at the University of Melbourne you
-get a discount through the School of Dentistry. You can call or make an appointment online at the
-following site : https://dental.unimelb.edu.au/dental-clinic
-University of Melbourne Psychological services
+get a discount through the School of Dentistry. You can call or make an appointment online [here](https://dental.unimelb.edu.au/dental-clinic) <br/><br/>
+    - University of Melbourne Psychological services <br/><br/>
 Taking care of your mental health is extremely important and it is important to know that there are
 resources available to you at the University of Melbourne to help with this. The University of
 Melbourne counselling services offers several free counselling sessions and professional
-practitioners services. Check out the services offered here : https://services.unimelb.edu.au/counsel
+practitioners services. Check out the services offered [here](https://services.unimelb.edu.au/counsel)
 and the wiki page on maintain work life balance and mental health here.
