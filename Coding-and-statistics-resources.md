@@ -70,7 +70,9 @@ This section contains links and resources/tips for using Stan. Much of this mate
 - A [tutorial](https://cdn.rawgit.com/qaecology/wiki_public/cde86b8d/coding_club_demos/RSwithR.html) on remote sensing in R.   
 - [Spatial Data Analysis and Modeling with R](http://rspatial.org/index.html) a very good website that provides materials to learn about spatial data analysis and modelling with R run by Robert Hijman
 - [Geocomputation with R](https://geocompr.robinlovelace.net/) a GitHub book with the most updated techniques for working with spatial data in R
-- r-spatial [website](https://www.r-spatial.org/) with news and updates on the developments of spatial data in R and some useful and informative posts
+- [Introduction to GIS with R](https://www.jessesadler.com/post/gis-with-r-intro/): Spatial data with the sp and sf packages
+- [r-spatial website](https://www.r-spatial.org/) with news and updates on the developments of spatial data in R and some useful and informative posts
+- [An Exploration of Simple Features for R](https://www.jessesadler.com/post/simple-feature-objects/): Building sfg, sfc, and sf objects from the sf package
 - A twelve-part [online course](https://data.cdrc.ac.uk/tutorial/an-introduction-to-spatial-data-analysis-and-visualisation-in-r) covering spatial data analysis and visualisation in R.  
 - The [spatial@Melbourne initiative](http://spatial.unimelb.edu.au/) is relevant to anyone interested in spatial data analysis 
 
