@@ -60,8 +60,8 @@ This page contains information and links to resources on coding and statistics.
 ## Machine learning & Modelling
 - [Statistical Learning (Self-Paced)](https://lagunita.stanford.edu/courses/HumanitiesSciences/StatLearning/Winter2016/about) - a free online course for supervised learning by Trevor Hastie and Robert Tibshirani
 - [An Introduction to Statistical Learning](http://www-bcf.usc.edu/~gareth/ISL/) with Applications in R (book)
-- [The Elements of Statistical Learning: Data Mining, Inference, and Prediction](https://web.stanford.edu/~hastie/ElemStatLearn//) (book)
-- Spatial Cross-Validation of Species Distribution Models in R: [Introducing the blockCV Package](https://methodsblog.com/2018/11/29/blockcv-english/)
+- [The Elements of Statistical Learning:](https://web.stanford.edu/~hastie/ElemStatLearn//) Data Mining, Inference, and Prediction (book)
+- [Spatial Cross-Validation of Species Distribution Models in R:](https://methodsblog.com/2018/11/29/blockcv-english/) Introducing the blockCV Package
 
 <a name="stanmodels"/>
 
