@@ -76,7 +76,10 @@ This section contains links and resources/tips for using Stan. Much of this mate
 - A twelve-part [online course](https://data.cdrc.ac.uk/tutorial/an-introduction-to-spatial-data-analysis-and-visualisation-in-r) covering spatial data analysis and visualisation in R.  
 - The [spatial@Melbourne initiative](http://spatial.unimelb.edu.au/) is relevant to anyone interested in spatial data analysis
 - Useful R spatial cheatsheets:
-  * [cartography](https://github.com/rstudio/cheatsheets/raw/master/cartography.pdf)
+  * [Simple Features (sf)](https://github.com/rstudio/cheatsheets/raw/master/sf.pdf) - Tools for working with spatial vector data: points, lines, polygons, etc.
+  * [cartography](https://github.com/rstudio/cheatsheets/raw/master/cartography.pdf) - Thematic maps with spatial objects.
+  * [leaflet](https://github.com/rstudio/cheatsheets/raw/master/leaflet.pdf) - Interactive maps in R with leaflet.
+
 
 <a name="websites"/>
 
