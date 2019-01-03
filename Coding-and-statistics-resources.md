@@ -5,6 +5,7 @@ This page contains information and links to resources on coding and statistics.
 [Using R](#usingr)  
 [General coding](#gencode)  
 [General statistics notes](#statsnotes)  
+[Machine learning & Modelling](#ml) 
 [Models in Stan](#stanmodels)  
 [Spatial data](#spatial)  
 [Making a website](#websites)  
@@ -53,6 +54,13 @@ This page contains information and links to resources on coding and statistics.
 - Information on [design matrices](http://genomicsclass.github.io/book/pages/expressing_design_formula.html) for fixed or random effects parameters here.  
 - Click [here](files/reading-equations.pdf "Reading equations") to download a pdf version of a powerpoint presentation on reading and writing regression equations. From the QAEco Coding & Math Club session on Oct 5 2017.
 - A short [presentation](https://cdn.rawgit.com/qaecology/wiki_public/master/coding_club_demos/hier-models.html) on hierarchical models from the QAEco Coding & Math Club session on May 31 2018.  
+
+<a name="ml"/>
+
+## Machine learning & Modelling
+- [Statistical Learning (Self-Paced)](https://lagunita.stanford.edu/courses/HumanitiesSciences/StatLearning/Winter2016/about) - a free online course for supervised learning by Trevor Hastie and Robert Tibshirani
+- [An Introduction to Statistical Learning](http://www-bcf.usc.edu/~gareth/ISL/) with Applications in R (book)
+- [The Elements of Statistical Learning: Data Mining, Inference, and Prediction](https://web.stanford.edu/~hastie/ElemStatLearn//) (book)
 
 <a name="stanmodels"/>
 
