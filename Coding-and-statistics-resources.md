@@ -79,8 +79,8 @@ This section contains links and resources/tips for using Stan. Much of this mate
   * [Simple Features (sf)](https://github.com/rstudio/cheatsheets/raw/master/sf.pdf) - tools for working with spatial vector data: points, lines, polygons...
   * [cartography](https://github.com/rstudio/cheatsheets/raw/master/cartography.pdf) - thematic maps with spatial objects
   * [leaflet](https://github.com/rstudio/cheatsheets/raw/master/leaflet.pdf) - interactive maps in R with leaflet
-![](https://www.rstudio.com/wp-content/uploads/2018/08/cartography-200x141@2x.png) ![](https://www.rstudio.com/wp-content/uploads/2018/10/sf-400x309.png)
 
+![](https://www.rstudio.com/wp-content/uploads/2018/08/cartography-200x141@2x.png)
 
 <a name="websites"/>
 
