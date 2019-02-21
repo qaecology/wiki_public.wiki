@@ -5,7 +5,7 @@ This page contains information and links to resources on coding and statistics.
 [Using R](#usingr)  
 [General coding](#gencode)  
 [General statistics notes](#statsnotes)  
-[Machine learning & Modelling](#ml)  
+[Machine learning & modelling](#ml)  
 [Models in Stan](#stanmodels)  
 [Spatial data](#spatial)  
 [Making a website](#websites)  
