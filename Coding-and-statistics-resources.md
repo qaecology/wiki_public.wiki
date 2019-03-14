@@ -128,6 +128,7 @@ This section contains links and resources/tips for using Stan. Much of this mate
 - [Here](https://cdn.rawgit.com/Doi90/lodestar/0ee30ccb/unmarked/unmarked.html) is a guide to fitting occupancy models with imperfect detection with the *unmarked* R package.
 
 <a name="species_distribution_modelling"/>
+
 ## Species Distribution Modelling In R
 - [Intro guide to the whole SDM process in R by Hijmans & Elith](https://cran.r-project.org/web/packages/dismo/vignettes/sdm.pdf)
 - [Boosted regression tree tutorial by Elith & Leathwick](https://cran.r-project.org/web/packages/dismo/vignettes/brt.pdf)
