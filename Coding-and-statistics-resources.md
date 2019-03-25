@@ -20,7 +20,7 @@ This page contains information and links to resources on coding and statistics.
 ## Research tools & computing resources
 - The university has a [series of blog posts](http://blogs.unimelb.edu.au/23researchthings/) on digital tools relevant to research. These posts cover data management, referencing, literature searches, statistical software, and more. Worth a look.
 - The university has several cloud computing options available (for free) to staff and students. [Details here](https://docs.cloud.unimelb.edu.au). The "Getting Started" and "Guides" tabs have good information on the different services available and how to access them.
--- One guide that is probably relevant to many of us is the[intro to RStudio Server.](https://docs.cloud.unimelb.edu.au/guides/application_rstudio/)
+- - One guide that is probably relevant to many of us is the[intro to RStudio Server.](https://docs.cloud.unimelb.edu.au/guides/application_rstudio/)
 
 
 <a name="usingr"/>
