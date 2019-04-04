@@ -108,7 +108,7 @@ This section contains links and resources/tips for using Stan. Much of this mate
 ## Version control with Git
 - [This](https://git-scm.com/book/en/v2) is the Git book and is worth reading if you want to use Git properly.
 - you can request a GitHub 'educational discount' and get free private repositories, via [this link](https://education.github.com/discount_requests/new)
-- [Here](https://cdn.rawgit.com/Doi90/lodestar/377f7fc5/RStudio_Git_Setup/Version_control_with_RStudio.html) is the guide to version control with RStudio from the Coding Club session on 19/04/2018.
+- [Here](https://doi90.github.io/lodestar/version-control-with-rstudio.html) is the guide to version control with RStudio from the Coding Club session on 19/04/2018.
 
 <a name="reproduce"/>
 
@@ -128,7 +128,7 @@ This section contains links and resources/tips for using Stan. Much of this mate
 <a name="unmarked"/>
 
 ## Introduction to *unmarked*
-- [Here](https://cdn.rawgit.com/Doi90/lodestar/0ee30ccb/unmarked/unmarked.html) is a guide to fitting occupancy models with imperfect detection with the *unmarked* R package.
+- [Here](https://doi90.github.io/lodestar/fitting-occupancy-models-with-unmarked.html) is a guide to fitting occupancy models with imperfect detection with the *unmarked* R package.
 
 <a name="species_distribution_modelling"/>
 
