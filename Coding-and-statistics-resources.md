@@ -107,8 +107,10 @@ This section contains links and resources/tips for using Stan. Much of this mate
 
 ## Version control with Git
 - [This](https://git-scm.com/book/en/v2) is the Git book and is worth reading if you want to use Git properly.
-- you can request a GitHub 'educational discount' and get free private repositories, via [this link](https://education.github.com/discount_requests/new)
 - [Here](https://doi90.github.io/lodestar/version-control-with-rstudio.html) is the guide to version control with RStudio from the Coding Club session on 19/04/2018.
+- The university has free gitlab access for students and staff at [https://gitlab.unimelb.edu.au/](https://gitlab.unimelb.edu.au/), which includes private and public accounts. You get 10 projects by default but can request increases.
+- you can request a GitHub 'educational discount' and get free private repositories for the duration of your stay as a student or academic, via [this link](https://education.github.com/discount_requests/new). Warning: when this ends your private repositories may become public or inaccessible once your pro account expires.
+- [Bitbucket](https://bitbucket.org/product) is the opposite model of github, and you can get free private repos but must pay to make them public.
 
 <a name="reproduce"/>
 
